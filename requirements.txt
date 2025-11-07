@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic
+python-dotenv
+pymongo
+httpx[http2]>=0.25.0
+beautifulsoup4
+tenacity
+apscheduler
+slowapi
+pytest
+pytest-asyncio
